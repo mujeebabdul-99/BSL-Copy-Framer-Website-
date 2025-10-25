@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Solutions Logistics, votre partenaire de confiance à chaque étape depuis 2006.</title>
+    <meta name="description"
+        content="BSL, votre partenaire expert en transport international, logistique et conseil, gère vos flux d'import-export, optimise la chaîne d'approvisionnement, assure le stockage et la distribution, et réduit les coûts et délais pour améliorer les performances de votre entreprise avec des services fiables.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Heebo:wght@400;500;700&family=Inter+Tight:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Fragment+Mono:wght@400&family=Inter:wght@400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="french-version">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#hero" class="logo-link">
+                        <img src="assets/images/logo.png" alt="Business Solutions Logistics" class="logo-image">
+                    </a>
+                </div>
+
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#services">Nos services</a></li>
+                        <li><a href="#hand-carry">Bagage accompagné</a></li>
+                        <li><a href="#consulting">Consulting</a></li>
+                    </ul>
+                </nav>
+                <div class="translate-main">
+                    <div class="header-actions">
+                        <button class="get-in-touch-btn" onclick="scrollToContact()">
+                            <span>Contacter-nous</span>
+                            <div class="btn-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false"
+                                    color="rgb(255, 255, 255)"
+                                    style="user-select: none; display: inline-block; fill: rgb(255, 255, 255); color: rgb(255, 255, 255); flex-shrink: 0;">
+                                    <g color="rgb(255, 255, 255)" weight="bold">
+                                        <path
+                                            d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z">
+                                        </path>
+                                    </g>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="header-divider"></div>
+                        <div class="language-selector">
+                            <select class="lang-select" onchange="switchLanguage(this.value)">
+                                <option value="en">EN</option>
+                                <option value="fr" selected>FR</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="mobile-menu-btn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <nav class="mobile-nav">
+                <ul class="mobile-nav-list">
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#services">Nos services</a></li>
+                    <li><a href="#hand-carry">Bagage accompagné</a></li>
+                    <li><a href="#consulting">Consulting</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-actions">
+                    <button class="get-in-touch-btn mobile" onclick="scrollToContact()">
+                        <span>Contacter-nous</span>
+                        <div class="btn-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false"
+                                color="rgb(255, 255, 255)"
+                                style="user-select: none; display: inline-block; fill: rgb(255, 255, 255); color: rgb(255, 255, 255); flex-shrink: 0;">
+                                <g color="rgb(255, 255, 255)" weight="bold">
+                                    <path
+                                        d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z">
+                                    </path>
+                                </g>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="hero-image">
+                <img src="assets/images/hero.jpg" alt="Global logistics network" class="hero-bg-img">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-line1">
+                        <span class="word">Votre</span>
+                        <span class="word">partenaire</span>
+                        <span class="word">de</span>
+                    </span>
+                    <span class="hero-title-line2">
+                        <span class="word">Confiance</span>
+                        <span class="word">à</span>
+                        <span class="word">chaque</span>
+                        <span class="word">étape</span>
+                    </span>
+                </h1>
+                <h6>Parce que vos projets ne dorment jamais, BSL construit des solutions fluides et fiables,
+                    24h/24 et 7j/7, du transport sur mesure au conseil stratégique.</h6>
+                <button class="hero-cta">
+                    <span>Demander une quotation</span>
+                    <div class="btn-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false"
+                            color="rgb(255, 255, 255)"
+                            style="user-select: none; display: inline-block; fill: rgb(255, 255, 255); color: rgb(255, 255, 255); flex-shrink: 0;">
+                            <g color="rgb(255, 255, 255)" weight="bold">
+                                <path
+                                    d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z">
+                                </path>
+                            </g>
+                        </svg>
+                    </div>
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="about-title">Depuis 2006, nous accompagnons vos projets en <span class="playfair-word">Transport</span>, <span class="playfair-word">Logistique</span> et <span class="playfair-word">Conseil</span>.
+            </h2>
+
+            <div class="about-main-content">
+                <div class="about-left">
+                    <div class="about-text">
+                        <p>At BSL, we support businesses in their international growth by streamlining transportation
+                            and logistics across more than <strong>120 partner countries.</strong></p>
+                    </div>
+                    <div class="innovation-main">
+                        <div class="innovation-icon">
+                       <img src="assets/images/J4smbMv18vNynmW0WNiM7m1cKw.jpg" alt="light">
+                        </div>
+
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="check-icon">✓</div>
+                                <span>Import-export <strong>specialist</strong></span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="check-icon">✓</div>
+                                <span><strong>IATA Agreement</strong> for air freight</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="check-icon">✓</div>
+                                <span>International Trade Development</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="check-icon">✓</div>
+                                <span><strong>Real-time digitized tracking</strong> of shipments</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="check-icon">✓</div>
+                                <span>Customs expertise and regulatory compliance</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quote">
+                        <p class="quote-text">"Making complexity simple is our business"</p>
+                        <p class="quote-author">Massoud Bari and Bora Pichaimani, founders of BSL</p>
+                    </div>
+                </div>
+
+                <div class="about-right">
+                    <img src="assets/images/cZLC5lrkojkG6e9stLU0WZqV1c.jpg" alt="BSL Founders" class="founders-photo">
+                </div>
+            </div>
+
+            <div class="about-bottom">
+                <div class="about-bottom-left">
+                    <h2 class="bottom-title">Une entreprise à taille humaine construite sur la Fiabilité et la Satisfaction Client.</h2>
+                    <p>Chez BSL, spécialiste du <strong>transport international</strong> et de la <strong>logistique sur mesure</strong>, nous plaçons la <strong>fiabilité</strong> et la <strong>satisfaction client</strong> au cœur de nos engagements. Notre <strong>structure à taille humaine</strong> garantit un <strong>accompagnement personnalisé</strong> et des <strong>solutions logistiques agiles.</strong></p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                      <img src="assets/images/3QyGTwnXiJPBFkguqJMnkSdC2E.jpg" alt="">
+                        </div>
+                        <div class="stat-number" data-target="150">0</div>
+                        <div class="stat-label">clients qui nous ont fait confiance pour des projets réussis</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                           <img src="assets/images/f56AnXi22i0tUWhWS48XDEGTE.jpg" alt="">
+                        </div>
+                        <div class="stat-number" data-target="300">0</div>
+                        <div class="stat-label">mille colis livrés à temps</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                          <img src="assets/images/Uf820pIvZIXm2xLvDGFp36014.jpg" alt="">
+                        </div>
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">pays où nous avons un réseau de partenaires</div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                          
+                            <img src="assets/images/7gPL81kWp0DLaLMgpFdc78ruh4.jpg" alt="">
+                        </div>
+                        <div class="stat-number" data-target="20">0</div>
+                        <div class="stat-label">années d'expertise en conseil et services fiables</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="services-title">Boostez Votre Croissance avec Notre Réseau Mondial de Partenaires.</h2>
+
+            <div class="services-content">
+                <div class="services-left">
+                    <div class="services-accordion">
+                        <div class="service-item active" data-service="air-freight">
+                            <div class="service-header">
+                                <span class="service-number">[01]</span>
+                                <span class="service-name">Transport Aérien</span>
+                            </div>
+                            <div class="service-content">
+                                <p>BSL fournit des solutions de transport aérien rapides et fiables pour vos expéditions urgentes dans le monde entier, garantissant une livraison ponctuelle à travers notre réseau mondial.</p>
+                                <ul class="service-features">
+                                    <li>✓ Livraison express en 24-48 heures</li>
+                                    <li>✓ Couverture mondiale dans plus de 120 pays</li>
+                                    <li>✓ Suivi et surveillance en temps réel</li>
+                                    <li>✓ Manipulation spécialisée pour cargaisons sensibles</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-item" data-service="road-transport">
+                            <div class="service-header">
+                                <span class="service-number">[02]</span>
+                                <span class="service-name">Transport Routier</span>
+                            </div>
+                            <div class="service-content">
+                                <p>Services complets de transport routier à travers plusieurs pays et régions, offrant des solutions flexibles et rentables pour vos besoins logistiques.</p>
+                                <ul class="service-features">
+                                    <li>✓ Expertise en transport transfrontalier</li>
+                                    <li>✓ Planification et routage flexibles</li>
+                                    <li>✓ Véhicules à température contrôlée disponibles</li>
+                                    <li>✓ Assistance au dédouanement</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-item" data-service="medical-transport">
+                            <div class="service-header">
+                                <span class="service-number">[03]</span>
+                                <span class="service-name">Transport Médical</span>
+                            </div>
+                            <div class="service-content">
+                                <p>Transport spécialisé d'équipements médicaux et pharmaceutiques avec contrôle de température, garantissant la conformité aux réglementations et normes de santé.</p>
+                                <ul class="service-features">
+                                    <li>✓ Transport à température contrôlée</li>
+                                    <li>✓ Expertise en conformité réglementaire</li>
+                                    <li>✓ Solutions d'emballage spécialisées</li>
+                                    <li>✓ Logistique médicale d'urgence</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="service-item" data-service="logistics">
+                            <div class="service-header">
+                                <span class="service-number">[04]</span>
+                                <span class="service-name">Logistics</span>
+                            </div>
+                            <div class="service-content">
+                                <p>BSL designs custom and flexible logistics solutions to optimize your supply chain and
+                                    enhance your competitiveness.</p>
+                                <ul class="service-features">
+                                    <li>✓ Full coverage from supplier order to final delivery</li>
+                                    <li>✓ Dedicated infrastructures: two logistics hubs for a tailored organization</li>
+                                    <li>✓ Continuous improvement of processes designed for agility and performance</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-right">
+                    <div class="service-image-container">
+                        <div class="service-image" data-service="air-freight">
+                            <img src="assets/images/AEroL4dDGnW8rfhKUP5t1Agxlnw.avif" alt="Air Freight Services"
+                                class="service-img">
+                        </div>
+                        <div class="service-image active" data-service="road-transport">
+                            <img src="assets/images/Eq9ZaQttan8mSiCE5huXHQFp1s.avif" alt="Road Transport Services"
+                                class="service-img">
+                        </div>
+                        <div class="service-image" data-service="medical-transport">
+                            <img src="assets/images/U41Te2DLVohd6yl7Y3k0d3Xrduo.avif" alt="Medical Transport Services"
+                                class="service-img">
+                        </div>
+                        <div class="service-image" data-service="logistics">
+                            <img src="assets/images/mJy8eX4Rr5VKsqAhEsZCHPM5AUw.avif" alt="Logistics Services"
+                                class="service-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hand Carry Section -->
+    <section class="hand-carry" id="hand-carry">
+        <div class="container">
+            <div class="hand-carry-content">
+                <div class="hand-carry-left">
+                    <div class="hand-carry-image">
+                        <img src="assets/images/hOzRdnANHvHlb7twos3CFn9sMo.avif" alt="Hand Carry Service"
+                            class="hand-carry-img">
+                        <div class="hand-carry-overlay">
+                            <div class="hand-carry-cta">
+                                <h3>Sign up to be notified as soon as a discounted express delivery is available!</h3>
+                                <div class="hand-carry-form">
+                                    <form method="POST" action="https://c640c881.sibforms.com/serve/MUIFAMYS_Rp1C5pq9I2_V4xxRbbeh93Zt6F8rbNWPRI40330GN1adBJm6jRjNREOeScyYy-5fzF6ux9_g0XtkjYS-pVc-4GuWRe0UAKRBRLQPXT0vac0fD_FHDiIZm9-VeefFSc7ko49r-uwLXbUEh5lSGfcyYPpokdJPzFk9TvqvOOPNeyp7Vf6bDJGKMGywxI0ABwWMm9zykQ1HQ==" data-type="subscription">
+                                        <input type="email" name="EMAIL" placeholder="Your email" class="hand-carry-inputt" required>
+                                        <button type="submit" class="hand-carry-btn">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="rgb(255, 255, 255)" style="user-select: none; display: inline-block; fill: rgb(255, 255, 255); color: rgb(255, 255, 255); flex-shrink: 0;">
+                                                <g color="rgb(255, 255, 255)" weight="bold">
+                                                    <path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z">
+                                                    </path>
+                                                </g>
+                                            </svg>
+                                        </button>
+                                        <input type="text" name="email_address_check" value="" class="input--hidden" style="display: none;">
+                                        <input type="hidden" name="locale" value="fr">
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hand-carry-right">
+                    <h2 class="hand-carry-title">Our Hand Carry solution for maximum Speed and optimal Security</h2>
+                    <p class="hand-carry-description">There is a delivery service that ensures your package reaches its
+                        destination in less than 24 hours, hand-delivered, even to the other side of the world. We serve
+                        all destinations, subject to embargoes. Our diverse team is ready to hop on the next available
+                        flight. Your package is registered as checked luggage or carry-on.</p>
+
+                    <div class="hand-carry-tabs">
+                        <div class="tab-item active" data-tab="traceability">
+                            <div class="tab-indicator">
+                                <div class="tab-dot"></div>
+                            </div>
+                            <span class="tab-name">Traceability</span>
+                        </div>
+                        <div class="tab-item" data-tab="privacy">
+                            <div class="tab-indicator">
+                                <div class="tab-dot"></div>
+                            </div>
+                            <span class="tab-name">Privacy</span>
+                        </div>
+                        <div class="tab-item" data-tab="security">
+                            <div class="tab-indicator">
+                                <div class="tab-dot"></div>
+                            </div>
+                            <span class="tab-name">Security</span>
+                        </div>
+                    </div>
+
+                    <div class="tab-content">
+                        <div class="tab-panel active" data-tab="traceability">
+                            <p>With our new technology, you'll have access to your package's exact location, displayed
+                                on a map with longitude and latitude. Your package is tracked, secured, and accompanied
+                                until its final delivery.</p>
+                        </div>
+                        <div class="tab-panel" data-tab="privacy">
+                            <p>Your personal information and package contents are protected with the highest level of
+                                confidentiality. We use encrypted communication channels and secure data storage to
+                                ensure your privacy is never compromised.</p>
+                        </div>
+                        <div class="tab-panel" data-tab="security">
+                            <p>Our hand carry service provides maximum security with 24/7 monitoring, secure storage
+                                facilities, and trained personnel. Your package is protected at every step of its
+                                journey with advanced security protocols.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consulting Section -->
+    <section class="consulting" id="consulting">
+        <div class="container">
+            <div class="consulting-content">
+                <div class="consulting-left">
+                    <h2 class="consulting-title">Step by Step towards the Growth of Your Business</h2>
+                    <p class="consulting-description">At BSL, we guide businesses in their <strong>international
+                            expansion</strong> with a clear and step-by-step approach, combining <strong>strategic
+                            advice</strong>, <strong>logistics expertise</strong>, and <strong>knowledge of global
+                            markets</strong>.</p>
+                </div>
+
+                <div class="consulting-right">
+                    <div class="process-timeline">
+                        <div class="process-step">
+                            <div class="step-icon">
+                                    <span class="step-icon-number">01</span>
+                            </div>
+                            <div class="step-content">
+                                <div class="step-number">
+                                    <img src="assets/images/aflKgr19MTUSOW57DeCrIJXhYRw.jpg" alt="01"
+                                        class="step-number-img">
+                                </div>
+                                <h3 class="step-title">Discover & Diagnose</h3>
+                                <p class="step-description">We assess your needs and target markets to identify growth
+                                    opportunities and drivers, both in France and internationally.</p>
+                            </div>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                    <span class="step-icon-number">02</span>
+                            </div>
+                            <div class="step-content">
+                                <div class="step-number">
+                                    <img src="assets/images/Lzlk3tO65lKI3mFXcbD4OXzjo8s.jpg" alt="02"
+                                        class="step-number-img">
+                                </div>
+                                <h3 class="step-title">Plan & Develop the Strategy</h3>
+                                <p class="step-description">With our expertise in Asia, Africa, and the United Arab
+                                    Emirates, we create a tailored plan: audit, market research, business plan, and
+                                    commercial strategy.</p>
+                            </div>
+                        </div>
+
+                        <div class="process-step">
+                            <div class="step-icon">
+                                    <span class="step-icon-number">03</span>
+                            </div>
+                            <div class="step-content">
+                                <div class="step-number">
+                                    <img src="assets/images/BMMuEZJoLUwzfETzSQsDSPIR8s.jpg" alt="03"
+                                        class="step-number-img">
+                                </div>
+                                <h3 class="step-title">Apply & Optimize</h3>
+                                <p class="step-description">We turn strategy into operational actions: set-up,
+                                    financing, site launch, and ongoing support to ensure the success of your projects.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="faq-content">
+                <div class="faq-left">
+                    <h2 class="faq-title">Frequently Asked<br>Questions</h2>
+                    <div class="faq-icon">
+                        <img src="assets/images/max0bKxsangnkRtitao8wiBbh4.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="faq-right">
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What types of transportation does BSL offer?</span>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                <p>BSL covers air freight, road freight, and sea freight, as well as specific solutions
+                                    like accompanied baggage and medical transport. We also offer international trade
+                                    consulting to support your development projects.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Do you only operate in France?</span>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                <p>No, BSL operates internationally across more than 120 countries. We have a global
+                                    network of partners and local expertise to serve your international logistics needs
+                                    wherever you are.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How quickly can I get a quote?</span>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We provide quotes within 24 hours for standard requests and same-day quotes for
+                                    urgent shipments. Our team is available 24/7 to respond to your logistics inquiries.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How do you ensure the safety of my shipments?</span>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                <p>We use advanced tracking systems, secure handling procedures, and comprehensive
+                                    insurance coverage. Our experienced team follows strict protocols to ensure your
+                                    shipments arrive safely and on time.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Do you offer support beyond transportation?</span>
+                                <div class="faq-toggle"></div>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, BSL provides comprehensive logistics consulting, customs clearance assistance,
+                                    warehousing solutions, and strategic advice to help optimize your supply chain and
+                                    international expansion.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-left">
+                    <h2 class="contact-title">Leave us a Message</h2>
+                    <p class="contact-description">Our team is here to support you and meet all your needs.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                                        stroke="#3B82F6" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path d="M22 6L12 13L2 6" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email</h3>
+                                <p><a href="mailto:contact@bslogistics.com" style="color: #1a1a1a; text-decoration: none;">contact@bslogistics.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M22 16.92V19.92C22.0011 20.1985 21.9441 20.4742 21.8325 20.7293C21.7209 20.9845 21.5573 21.2136 21.3521 21.4019C21.1469 21.5901 20.9046 21.7335 20.6407 21.8227C20.3769 21.9119 20.0974 21.9451 19.82 21.92C16.7428 21.5856 13.787 20.5341 11.19 18.85C8.77382 17.3147 6.72533 15.2662 5.18999 12.85C3.49997 10.2412 2.44824 7.27099 2.11999 4.18C2.095 3.90347 2.12787 3.62476 2.21649 3.36162C2.30512 3.09849 2.44756 2.85669 2.63476 2.65162C2.82196 2.44655 3.0498 2.28271 3.30379 2.17052C3.55777 2.05833 3.83233 2.00026 4.10999 2H7.10999C7.59531 1.99522 8.06679 2.16708 8.43376 2.48353C8.80073 2.79999 9.03996 3.23945 9.10999 3.72C9.23662 4.68007 9.47144 5.62273 9.80999 6.53C9.94454 6.88792 9.97366 7.27691 9.89391 7.65088C9.81415 8.02485 9.62886 8.36811 9.35999 8.64L8.08999 9.91C9.51355 12.4135 11.5865 14.4864 14.09 15.91L15.36 14.64C15.6319 14.3711 15.9751 14.1858 16.3491 14.1061C16.7231 14.0263 17.1121 14.0555 17.47 14.19C18.3773 14.5286 19.3199 14.7634 20.28 14.89C20.7658 14.9605 21.2094 15.2032 21.5265 15.5715C21.8437 15.9398 22.0122 16.4082 22 16.92Z"
+                                        stroke="#3B82F6" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+33148605605" style="color: #1a1a1a; text-decoration: none;">+331 48 60 56 05</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M21 10C21 17 12 23 12 23S3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z"
+                                        stroke="#3B82F6" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+                                        stroke="#3B82F6" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Address</h3>
+                                <p><a href="https://www.google.com/maps/place/Business+Solutions+%26+Logistics/@48.9839195,2.5460103,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47e615a9a6ca1cc3:0x7fe43f5be0c1e89a!8m2!3d48.9839195!4d2.5485852!16s%2Fg%2F1hc1gs080?entry=ttu&g_ep=EgoyMDI1MTAxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" style="color: #1a1a1a; text-decoration: none;">71 bis Rue de Roissy<br>93290 Tremblay-en-France</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <div class="contact-form-container">
+                        <form class="contact-form" method="POST" action="https://c640c881.sibforms.com/serve/MUIFAMZPlWnWLYVvhGiBUi4OyCOvQIIkytz2HL7jF06Mcp8hDn4hiKvS2180uDdpVCE4l_hmzM2yNBHJoONd3_99xxvBFzG-sfGy7S57sfJZDqnmgTP_pQY9BTGPvypt1X6CkZdkYY3Fn_WYfXdN4oSAh99pbipv_9-j06Gbz-cTNGNX95EM4gRCCeqXQtOH75q6bm36Fjs_OgaWUw==">
+                            <div class="form-group">
+                                <label for="NOM">Nom</label>
+                                <input type="text" id="NOM" name="NOM" placeholder="Entrez votre nom" required="">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="PRENOM">Prénom</label>
+                                <input type="text" id="PRENOM" name="PRENOM" placeholder="Entrez votre prénom" required="">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="EMAIL">Email</label>
+                                <input type="email" id="EMAIL" name="EMAIL" placeholder="Veuillez entrer votre adresse email" required="">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="MESSAGE">Votre message</label>
+                                <textarea id="MESSAGE" name="MESSAGE" rows="5" placeholder="Entrez votre message" required=""></textarea>
+                            </div>
+
+                            <button type="submit" class="contact-submit-btn">
+                                <span>Message envoyé</span>
+                                <div class="btn-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="rgb(255, 255, 255)" style="user-select: none; display: inline-block; fill: #1d1ee3; color: #1d1ee3; flex-shrink: 0;">
+                                        <g color="rgb(255, 255, 255)" weight="bold">
+                                            <path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z">
+                                            </path>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </button>
+                            
+                            <!-- Hidden fields for Brevo -->
+                            <input type="text" name="email_address_check" style="visibility: hidden;" value="" class="input--hidden">
+                            <input type="hidden" name="locale" value="fr">
+                            <input type="hidden" name="html_type" value="simple">
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map">
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.1234567890!2d2.5460103!3d48.9839195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e615a9a6ca1cc3%3A0x7fe43f5be0c1e89a!2sBusiness%20Solutions%20%26%20Logistics!5e0!3m2!1sen!2sfr!4v1234567890"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Clients and Partners Section -->
+    <section class="clients-partners">
+        <div class="container">
+            <h2 class="clients-title">Clients and partners by our side</h2>
+            <div class="marquee-container">
+                <div class="marquee">
+                    <div class="marquee-content">
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo1.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo2.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo3.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo4.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo5.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo6.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo1.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo2.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo3.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo4.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo5.avif" alt="" class="logo-icon">
+                        </div>
+                        <div class="client-logo">
+                            <img src="assets/images/client-logo6.avif" alt="" class="logo-icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Business Solutions Logistics" class="footer-logo-image">
+                    </div>
+                    <p class="company-tagline">Your trusted partner <br>through every stage since 2016</p>
+                    <div class="partner-logo">
+                      <img src="assets/images/oh1cCGuqHLdrhkSzU6jvJcv3qzs.avif" alt="">
+                    </div>
+                </div>
+
+                <div class="footer-center">
+                    <h3 class="newsletter-title">Newsletter</h3>
+                    <p class="newsletter-description">From your vision to the destination, we make the connection.</p>
+                    <form class="newsletter-form" method="POST" action="https://c640c881.sibforms.com/serve/MUIFAMYS_Rp1C5pq9I2_V4xxRbbeh93Zt6F8rbNWPRI40330GN1adBJm6jRjNREOeScyYy-5fzF6ux9_g0XtkjYS-pVc-4GuWRe0UAKRBRLQPXT0vac0fD_FHDiIZm9-VeefFSc7ko49r-uwLXbUEh5lSGfcyYPpokdJPzFk9TvqvOOPNeyp7Vf6bDJGKMGywxI0ABwWMm9zykQ1HQ==" data-type="subscription">
+                        <div class="newsletter-input-group">
+                            <input type="email" name="EMAIL" placeholder="Your email" class="newsletter-input" required>
+                            <button type="submit" class="newsletter-btn">
+                                <span>Sign up</span>
+                                <div class="newsletter-icon">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M8 1L15 8L8 15M15 8H1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                        <input type="text" name="email_address_check" value="" class="input--hidden" style="display: none;">
+                        <input type="hidden" name="locale" value="fr">
+                    </form>
+                </div>
+
+                <div class="footer-right">
+                    <h3 class="quick-links-title">Quick Links</h3>
+                    <ul class="quick-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#hand-carry">Accompanied Luggage</a></li>
+                        <li><a href="#consulting">Consulting</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#faq">Frequently Asked Questions</a></li>
+                        <li><a href="#contact" onclick="scrollToContact()">Get in touch</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">© 2025 Business Solutions Logistics. All rights reserved.</p>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/animations.js"></script>
+    
+        <!-- Form Submission Handler -->
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                // Contact form handler
+                const contactForm = document.querySelector('.contact-form');
+                if (contactForm) {
+                    contactForm.addEventListener('submit', function(e) {
+                        e.preventDefault(); // Prevent default form submission
+                        
+                        const submitButton = contactForm.querySelector('.contact-submit-btn');
+                        const originalText = submitButton.querySelector('span').textContent;
+                        
+                        // Show loading state
+                        submitButton.querySelector('span').textContent = 'Envoi en cours...';
+                        submitButton.disabled = true;
+                        
+                        // Create a temporary form for submission
+                        const tempForm = document.createElement('form');
+                        tempForm.method = 'POST';
+                        tempForm.action = contactForm.action;
+                        tempForm.target = '_blank'; // Open in new tab
+                        tempForm.style.display = 'none';
+                        
+                        // Copy all form data to temporary form
+                        const formData = new FormData(contactForm);
+                        for (let [key, value] of formData.entries()) {
+                            const input = document.createElement('input');
+                            input.type = 'hidden';
+                            input.name = key;
+                            input.value = value;
+                            tempForm.appendChild(input);
+                        }
+                        
+                        // Add temporary form to page and submit
+                        document.body.appendChild(tempForm);
+                        tempForm.submit();
+                        
+                        // Clean up
+                        document.body.removeChild(tempForm);
+                        
+                        // Show success message
+                        showContactSuccessMessage();
+                        contactForm.reset(); // Clear the form
+                        
+                        // Reset button
+                        submitButton.querySelector('span').textContent = originalText;
+                        submitButton.disabled = false;
+                    });
+                }
+                
+                // Newsletter form handlers
+                const newsletterForms = document.querySelectorAll('.newsletter-form, .hand-carry-form form');
+                newsletterForms.forEach(form => {
+                    form.addEventListener('submit', function(e) {
+                        e.preventDefault(); // Prevent default form submission
+                        
+                        const submitButton = form.querySelector('button[type="submit"]');
+                        const originalText = submitButton.querySelector('span') ? submitButton.querySelector('span').textContent : submitButton.textContent;
+                        
+                        // Show loading state
+                        const originalContent = submitButton.innerHTML;
+                        submitButton.innerHTML = `
+                            <span>Inscription...</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" focusable="false" color="rgb(255, 255, 255)" style="user-select: none; display: inline-block; fill: rgb(255, 255, 255); color: rgb(255, 255, 255); flex-shrink: 0;">
+                                <g color="rgb(255, 255, 255)" weight="bold">
+                                    <path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z">
+                                    </path>
+                                </g>
+                            </svg>
+                        `;
+                        submitButton.disabled = true;
+                        
+                        // Create a temporary form for submission
+                        const tempForm = document.createElement('form');
+                        tempForm.method = 'POST';
+                        tempForm.action = form.action;
+                        tempForm.target = '_blank'; // Open in new tab
+                        tempForm.style.display = 'none';
+                        
+                        // Copy all form data to temporary form
+                        const formData = new FormData(form);
+                        for (let [key, value] of formData.entries()) {
+                            const input = document.createElement('input');
+                            input.type = 'hidden';
+                            input.name = key;
+                            input.value = value;
+                            tempForm.appendChild(input);
+                        }
+                        
+                        // Add temporary form to page and submit
+                        document.body.appendChild(tempForm);
+                        tempForm.submit();
+                        
+                        // Clean up
+                        document.body.removeChild(tempForm);
+                        
+                        // Show success message
+                        showNewsletterSuccessMessage(form);
+                        form.reset(); // Clear the form
+                        
+                        // Reset button
+                        submitButton.innerHTML = originalContent;
+                        submitButton.disabled = false;
+                    });
+                });
+            });
+            
+            function showContactSuccessMessage() {
+                const successMessage = document.createElement('div');
+                successMessage.className = 'form-success-message';
+                successMessage.innerHTML = `
+                    <div style="background: #e7faf0; color: #085229; padding: 15px; border-radius: 8px; margin-top: 15px; text-align: center; border: 1px solid #13ce66;">
+                        <strong>✅ Message envoyé avec succès!</strong><br>
+                        Merci pour votre message. Nous vous répondrons bientôt.<br>
+                        <small style="opacity: 0.8;">Une page de confirmation s'est ouverte dans un nouvel onglet.</small>
+                    </div>
+                `;
+                
+                const form = document.querySelector('.contact-form');
+                form.parentNode.insertBefore(successMessage, form.nextSibling);
+                
+                // Remove message after 8 seconds
+                setTimeout(() => {
+                    if (successMessage.parentNode) {
+                        successMessage.parentNode.removeChild(successMessage);
+                    }
+                }, 8000);
+            }
+            
+            function showNewsletterSuccessMessage(form) {
+                const successMessage = document.createElement('div');
+                successMessage.className = 'newsletter-success-message';
+                successMessage.innerHTML = `
+                    <div style="background: #e7faf0; color: #085229; padding: 15px; border-radius: 8px; margin-top: 15px; text-align: center; border: 1px solid #13ce66;">
+                        <strong>✅ Inscription réussie!</strong><br>
+                        Merci pour votre inscription à notre newsletter.<br>
+                        <small style="opacity: 0.8;">Une page de confirmation s'est ouverte dans un nouvel onglet.</small>
+                    </div>
+                `;
+                
+                // Insert after the hand-carry-form container, not inside it
+                const handCarryForm = form.closest('.hand-carry-form');
+                if (handCarryForm) {
+                    handCarryForm.parentNode.insertBefore(successMessage, handCarryForm.nextSibling);
+                } else {
+                    // Fallback: insert after the form
+                    form.parentNode.insertBefore(successMessage, form.nextSibling);
+                }
+                
+                // Remove message after 8 seconds
+                setTimeout(() => {
+                    if (successMessage.parentNode) {
+                        successMessage.parentNode.removeChild(successMessage);
+                    }
+                }, 8000);
+            }
+        </script>
+    
+    
+    <!-- Language Switching -->
+    <script>
+        function switchLanguage(lang) {
+            if (lang === 'en') {
+                window.location.href = 'fr/index.html';
+            } else if (lang === 'fr') {
+                window.location.href = 'index.html';
+            }
+        }
+    </script>
+</body>
+
+</html>
